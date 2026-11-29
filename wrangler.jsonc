@@ -1,8 +1,8 @@
 {
-  "name": "oberoi-tiffin",
+  "name": "insatiffin",
   "main": "dist/server/index.js",
   "compatibility_date": "2026-11-26",
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": false,
   "d1_databases": [
     {
